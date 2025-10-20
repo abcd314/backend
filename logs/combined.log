@@ -113,3 +113,122 @@
 {"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:12:10:40 +0000] \"GET /health HTTP/1.1\" 403 51 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T12:10:40.118Z"}
 {"ip":"::ffff:127.0.0.1","level":"warn","message":"Rate-limit exceeded","path":"/health","service":"backend","timestamp":"2025-10-20T12:10:40.579Z","userAgent":"Thunder Client (https://www.thunderclient.com)"}
 {"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:12:10:40 +0000] \"GET /health HTTP/1.1\" 403 51 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T12:10:40.581Z"}
+{"level":"info","message":"Getting users...","service":"backend","timestamp":"2025-10-20T13:07:39.378Z"}
+{"level":"info","message":"Getting users...","service":"backend","timestamp":"2025-10-20T13:07:43.309Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:07:43 +0000] \"GET /api/users HTTP/1.1\" 200 187 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:07:43.964Z"}
+{"level":"info","message":"Getting user by id: 1","service":"backend","timestamp":"2025-10-20T13:31:36.448Z"}
+{"level":"error","message":"Error fetching user by id: userIdSchema is not defined","service":"backend","timestamp":"2025-10-20T13:31:36.450Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:31:36 +0000] \"GET /api/users/1 HTTP/1.1\" 500 1242 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:31:36.453Z"}
+{"level":"info","message":"Getting user by id: 1","service":"backend","timestamp":"2025-10-20T13:33:32.590Z"}
+{"level":"info","message":"User abc@abc.com retrieved successfully","service":"backend","timestamp":"2025-10-20T13:33:33.367Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:33:33 +0000] \"GET /api/users/1 HTTP/1.1\" 200 172 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:33:33.373Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:48:48 +0000] \"GET /api/users/update/1 HTTP/1.1\" 404 157 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:48:48.026Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:49:20 +0000] \"POST /api/users/update/1 HTTP/1.1\" 404 158 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:49:20.253Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:49:38 +0000] \"PUT /api/users/update/1 HTTP/1.1\" 404 157 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:49:38.477Z"}
+{"level":"info","message":"User authenticated successfully: abc@abc.com","service":"backend","timestamp":"2025-10-20T13:50:17.936Z"}
+{"level":"info","message":"User signed in successfully: abc@abc.com","service":"backend","timestamp":"2025-10-20T13:50:17.941Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:50:17 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 107 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:50:17.943Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:51:22 +0000] \"POST /api/users/update/1 HTTP/1.1\" 404 158 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:51:22.421Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:51:52 +0000] \"PUT /api/users/update/1 HTTP/1.1\" 404 157 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:51:52.814Z"}
+{"level":"info","message":"Updating user: 1","service":"backend","timestamp":"2025-10-20T13:53:02.240Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:53:02 +0000] \"PUT /api/users/1 HTTP/1.1\" 401 96 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:53:02.249Z"}
+{"level":"info","message":"User authenticated successfully: abc@abc.com","service":"backend","timestamp":"2025-10-20T13:53:37.955Z"}
+{"level":"info","message":"User signed in successfully: abc@abc.com","service":"backend","timestamp":"2025-10-20T13:53:37.957Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:53:37 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 107 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:53:37.958Z"}
+{"level":"info","message":"Updating user: 1","service":"backend","timestamp":"2025-10-20T13:54:16.753Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:13:54:16 +0000] \"PUT /api/users/1 HTTP/1.1\" 401 96 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T13:54:16.756Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:15:14 +0000] \"PUT /api/auth/sign-in HTTP/1.1\" 404 155 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:15:14.808Z"}
+{"level":"info","message":"User authenticated successfully: abc@abc.com","service":"backend","timestamp":"2025-10-20T14:15:22.667Z"}
+{"level":"info","message":"User signed in successfully: abc@abc.com","service":"backend","timestamp":"2025-10-20T14:15:22.676Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:15:22 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 107 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:15:22.682Z"}
+{"level":"info","message":"User authenticated: abc@abc.com (admin)","service":"backend","timestamp":"2025-10-20T14:16:18.172Z"}
+{"level":"info","message":"Updating user: 1","service":"backend","timestamp":"2025-10-20T14:16:18.174Z"}
+{"level":"error","message":"Error updating user 1: Cannot convert undefined or null to object","service":"backend","stack":"TypeError: Cannot convert undefined or null to object\n    at Function.entries (<anonymous>)\n    at orderSelectedFields (file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/utils.js:53:17)\n    at file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/utils.js:63:22\n    at Array.reduce (<anonymous>)\n    at orderSelectedFields (file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/utils.js:53:33)\n    at QueryPromise.returning (file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/pg-core/query-builders/update.js:178:29)\n    at updateUser (file:///C:/Users/kbxyz/Desktop/dops/backend/src/services/users.service.js:93:8)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async updateUserById (file:///C:/Users/kbxyz/Desktop/dops/backend/src/controllers/users.conroller.js:111:25)","timestamp":"2025-10-20T14:16:18.423Z"}
+{"level":"error","message":"Error updating user: Cannot convert undefined or null to object","service":"backend","timestamp":"2025-10-20T14:16:18.424Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:16:18 +0000] \"PUT /api/users/1 HTTP/1.1\" 500 1137 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:16:18.427Z"}
+{"level":"info","message":"User authenticated successfully: abc@abc.com","service":"backend","timestamp":"2025-10-20T14:18:27.426Z"}
+{"level":"info","message":"User signed in successfully: abc@abc.com","service":"backend","timestamp":"2025-10-20T14:18:27.428Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:18:27 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 107 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:18:27.429Z"}
+{"level":"info","message":"User authenticated: abc@abc.com (admin)","service":"backend","timestamp":"2025-10-20T14:18:38.952Z"}
+{"level":"info","message":"Getting users...","service":"backend","timestamp":"2025-10-20T14:18:38.953Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:18:39 +0000] \"GET /api/users HTTP/1.1\" 200 187 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:18:39.180Z"}
+{"level":"info","message":"User authenticated: abc@abc.com (admin)","service":"backend","timestamp":"2025-10-20T14:18:50.143Z"}
+{"level":"info","message":"Getting user by id: 2","service":"backend","timestamp":"2025-10-20T14:18:50.144Z"}
+{"level":"error","message":"Error getting user by id:  User not found","service":"backend","stack":"Error: User not found\n    at getUserById (file:///C:/Users/kbxyz/Desktop/dops/backend/src/services/users.service.js:33:19)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async fetchUserById (file:///C:/Users/kbxyz/Desktop/dops/backend/src/controllers/users.conroller.js:37:18)","timestamp":"2025-10-20T14:18:50.369Z"}
+{"level":"error","message":"Error fetching user by id: Error getting user by id","service":"backend","timestamp":"2025-10-20T14:18:50.370Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:18:50 +0000] \"GET /api/users/2 HTTP/1.1\" 500 495 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:18:50.372Z"}
+{"level":"info","message":"User authenticated: abc@abc.com (admin)","service":"backend","timestamp":"2025-10-20T14:19:11.710Z"}
+{"level":"info","message":"Getting user by id: 1","service":"backend","timestamp":"2025-10-20T14:19:11.711Z"}
+{"level":"info","message":"User abc@abc.com retrieved successfully","service":"backend","timestamp":"2025-10-20T14:19:12.182Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:19:12 +0000] \"GET /api/users/1 HTTP/1.1\" 200 172 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:19:12.184Z"}
+{"level":"info","message":"User signed out successfully","service":"backend","timestamp":"2025-10-20T14:19:40.522Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:19:40 +0000] \"POST /api/auth/sign-out HTTP/1.1\" 200 42 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:19:40.524Z"}
+{"level":"info","message":"User abcd@abcd.com created succcessfully","service":"backend","timestamp":"2025-10-20T14:20:34.853Z"}
+{"level":"info","message":"User registered successfully: abcd@abcd.com","service":"backend","timestamp":"2025-10-20T14:20:34.854Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:20:34 +0000] \"POST /api/auth/sign-up HTTP/1.1\" 201 97 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:20:34.859Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:20:51 +0000] \"POST /api/users/1 HTTP/1.1\" 404 151 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:20:51.001Z"}
+{"level":"info","message":"User authenticated: abcd@abcd.com (user)","service":"backend","timestamp":"2025-10-20T14:20:55.871Z"}
+{"level":"info","message":"Getting user by id: 1","service":"backend","timestamp":"2025-10-20T14:20:55.872Z"}
+{"level":"info","message":"User abc@abc.com retrieved successfully","service":"backend","timestamp":"2025-10-20T14:20:56.121Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:20:56 +0000] \"GET /api/users/1 HTTP/1.1\" 200 172 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:20:56.123Z"}
+{"level":"info","message":"User authenticated: abcd@abcd.com (user)","service":"backend","timestamp":"2025-10-20T14:21:20.483Z"}
+{"level":"info","message":"Getting users...","service":"backend","timestamp":"2025-10-20T14:21:20.484Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:21:20 +0000] \"GET /api/users/ HTTP/1.1\" 200 312 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:21:20.733Z"}
+{"level":"info","message":"User authenticated: abcd@abcd.com (user)","service":"backend","timestamp":"2025-10-20T14:22:01.264Z"}
+{"level":"info","message":"Updating user: 1","service":"backend","timestamp":"2025-10-20T14:22:01.266Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:22:01 +0000] \"PUT /api/users/1 HTTP/1.1\" 403 78 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:22:01.271Z"}
+{"level":"info","message":"User authenticated: abcd@abcd.com (user)","service":"backend","timestamp":"2025-10-20T14:22:12.535Z"}
+{"level":"info","message":"Updating user: 2","service":"backend","timestamp":"2025-10-20T14:22:12.536Z"}
+{"level":"error","message":"Error updating user 2: Cannot convert undefined or null to object","service":"backend","stack":"TypeError: Cannot convert undefined or null to object\n    at Function.entries (<anonymous>)\n    at orderSelectedFields (file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/utils.js:53:17)\n    at file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/utils.js:63:22\n    at Array.reduce (<anonymous>)\n    at orderSelectedFields (file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/utils.js:53:33)\n    at QueryPromise.returning (file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/pg-core/query-builders/update.js:178:29)\n    at updateUser (file:///C:/Users/kbxyz/Desktop/dops/backend/src/services/users.service.js:93:8)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async updateUserById (file:///C:/Users/kbxyz/Desktop/dops/backend/src/controllers/users.conroller.js:111:25)","timestamp":"2025-10-20T14:22:13.015Z"}
+{"level":"error","message":"Error updating user: Cannot convert undefined or null to object","service":"backend","timestamp":"2025-10-20T14:22:13.016Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:22:13 +0000] \"PUT /api/users/2 HTTP/1.1\" 500 1137 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:22:13.017Z"}
+{"level":"info","message":"User authenticated successfully: abcd@abcd.com","service":"backend","timestamp":"2025-10-20T14:24:58.001Z"}
+{"level":"info","message":"User signed in successfully: abcd@abcd.com","service":"backend","timestamp":"2025-10-20T14:24:58.006Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:24:58 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 109 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:24:58.010Z"}
+{"level":"info","message":"User authenticated: abcd@abcd.com (user)","service":"backend","timestamp":"2025-10-20T14:25:18.505Z"}
+{"level":"warn","message":"Access denied for user abcd@abcd.com with role user. Required: admin","service":"backend","timestamp":"2025-10-20T14:25:18.506Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:25:18 +0000] \"DELETE /api/users/1 HTTP/1.1\" 403 62 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:25:18.508Z"}
+{"level":"info","message":"User authenticated: abcd@abcd.com (user)","service":"backend","timestamp":"2025-10-20T14:26:21.211Z"}
+{"level":"info","message":"Updating user: 1","service":"backend","timestamp":"2025-10-20T14:26:21.211Z"}
+{"level":"error","message":"Error updating user: formatValidationError is not defined","service":"backend","timestamp":"2025-10-20T14:26:21.213Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:26:21 +0000] \"PUT /api/users/1 HTTP/1.1\" 400 1290 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:26:21.216Z"}
+{"level":"info","message":"User authenticated successfully: abcd@abcd.com","service":"backend","timestamp":"2025-10-20T14:29:56.102Z"}
+{"level":"info","message":"User signed in successfully: abcd@abcd.com","service":"backend","timestamp":"2025-10-20T14:29:56.110Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:29:56 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 109 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:29:56.118Z"}
+{"level":"info","message":"User authenticated: abcd@abcd.com (user)","service":"backend","timestamp":"2025-10-20T14:30:19.161Z"}
+{"level":"info","message":"Updating user: 2","service":"backend","timestamp":"2025-10-20T14:30:19.163Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:30:19 +0000] \"PUT /api/users/2 HTTP/1.1\" 400 88 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:30:19.170Z"}
+{"level":"info","message":"User authenticated: abcd@abcd.com (user)","service":"backend","timestamp":"2025-10-20T14:31:06.193Z"}
+{"level":"info","message":"Updating user: 2","service":"backend","timestamp":"2025-10-20T14:31:06.194Z"}
+{"level":"error","message":"Error updating user 2: Cannot convert undefined or null to object","service":"backend","stack":"TypeError: Cannot convert undefined or null to object\n    at Function.entries (<anonymous>)\n    at orderSelectedFields (file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/utils.js:53:17)\n    at file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/utils.js:63:22\n    at Array.reduce (<anonymous>)\n    at orderSelectedFields (file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/utils.js:53:33)\n    at QueryPromise.returning (file:///C:/Users/kbxyz/Desktop/dops/backend/node_modules/drizzle-orm/pg-core/query-builders/update.js:178:29)\n    at updateUser (file:///C:/Users/kbxyz/Desktop/dops/backend/src/services/users.service.js:93:8)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async updateUserById (file:///C:/Users/kbxyz/Desktop/dops/backend/src/controllers/users.conroller.js:112:25)","timestamp":"2025-10-20T14:31:06.463Z"}
+{"level":"error","message":"Error updating user: Cannot convert undefined or null to object","service":"backend","timestamp":"2025-10-20T14:31:06.464Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:31:06 +0000] \"PUT /api/users/2 HTTP/1.1\" 500 1137 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:31:06.467Z"}
+{"level":"info","message":"User authenticated successfully: abcd@abcd.com","service":"backend","timestamp":"2025-10-20T14:38:40.741Z"}
+{"level":"info","message":"User signed in successfully: abcd@abcd.com","service":"backend","timestamp":"2025-10-20T14:38:40.750Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:38:40 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 109 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:38:40.756Z"}
+{"level":"info","message":"User authenticated: abcd@abcd.com (user)","service":"backend","timestamp":"2025-10-20T14:39:13.421Z"}
+{"level":"info","message":"Updating user: 2","service":"backend","timestamp":"2025-10-20T14:39:13.422Z"}
+{"level":"info","message":"User abcd@abcd.com updated successfully","service":"backend","timestamp":"2025-10-20T14:39:14.148Z"}
+{"level":"info","message":"User abcd@abcd.com updated successfully","service":"backend","timestamp":"2025-10-20T14:39:14.149Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:39:14 +0000] \"PUT /api/users/2 HTTP/1.1\" 200 186 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:39:14.153Z"}
+{"level":"info","message":"User authenticated successfully: abc@abc.com","service":"backend","timestamp":"2025-10-20T14:41:46.279Z"}
+{"level":"info","message":"User signed in successfully: abc@abc.com","service":"backend","timestamp":"2025-10-20T14:41:46.281Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:41:46 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 107 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:41:46.283Z"}
+{"level":"info","message":"User authenticated: abc@abc.com (admin)","service":"backend","timestamp":"2025-10-20T14:42:01.191Z"}
+{"level":"info","message":"Deleting user: 2","service":"backend","timestamp":"2025-10-20T14:42:01.192Z"}
+{"level":"info","message":"User abcd@abcd.com deleted successfully","service":"backend","timestamp":"2025-10-20T14:42:01.925Z"}
+{"level":"info","message":"User abcd@abcd.com deleted successfully","service":"backend","timestamp":"2025-10-20T14:42:01.926Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:42:01 +0000] \"DELETE /api/users/2 HTTP/1.1\" 200 108 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:42:01.927Z"}
+{"level":"info","message":"User authenticated: abc@abc.com (admin)","service":"backend","timestamp":"2025-10-20T14:43:35.928Z"}
+{"level":"info","message":"Getting users...","service":"backend","timestamp":"2025-10-20T14:43:35.929Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:43:36 +0000] \"GET /api/users/ HTTP/1.1\" 200 187 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:43:36.174Z"}
+{"level":"info","message":"User authenticated: abc@abc.com (admin)","service":"backend","timestamp":"2025-10-20T14:44:33.436Z"}
+{"level":"info","message":"Updating user: 1","service":"backend","timestamp":"2025-10-20T14:44:33.437Z"}
+{"level":"info","message":"User abc@abc.com updated successfully","service":"backend","timestamp":"2025-10-20T14:44:34.187Z"}
+{"level":"info","message":"User abc@abc.com updated successfully","service":"backend","timestamp":"2025-10-20T14:44:34.188Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:44:34 +0000] \"PUT /api/users/1 HTTP/1.1\" 200 185 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:44:34.190Z"}
+{"level":"info","message":"User authenticated: abc@abc.com (admin)","service":"backend","timestamp":"2025-10-20T14:44:49.636Z"}
+{"level":"info","message":"Updating user: 1","service":"backend","timestamp":"2025-10-20T14:44:49.636Z"}
+{"level":"info","message":"User abc@abc.com updated successfully","service":"backend","timestamp":"2025-10-20T14:44:50.588Z"}
+{"level":"info","message":"User abc@abc.com updated successfully","service":"backend","timestamp":"2025-10-20T14:44:50.589Z"}
+{"level":"info","message":"::ffff:127.0.0.1 - - [20/Oct/2025:14:44:50 +0000] \"PUT /api/users/1 HTTP/1.1\" 200 183 \"-\" \"Thunder Client (https://www.thunderclient.com)\"","service":"backend","timestamp":"2025-10-20T14:44:50.591Z"}
